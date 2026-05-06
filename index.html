@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IlyaAllShope | Premium Digital Store</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container nav-wrapper">
+            <div class="logo">
+                <i class="fa-solid fa-bolt-lightning"></i> Ilya<span>AllShope</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#" onclick="showPage('home')">Home</a></li>
+                <li><a href="#" onclick="showPage('product')">Produk</a></li>
+                <li><a href="#" onclick="showPage('about')">About</a></li>
+                <li><a href="#" onclick="showPage('contact')">Kontak</a></li>
+            </ul>
+            <div id="auth-section">
+                <button id="login-btn" class="btn-login-nav" onclick="showPage('login')">Login</button>
+                <div id="user-info" class="user-badge hidden">
+                    <span id="user-email"></span>
+                    <button class="btn-logout" onclick="logout()"><i class="fa-solid fa-right-from-bracket"></i></button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="page active">
+        <div class="hero container">
+            <div class="hero-text">
+                <span class="badge">#1 Terpercaya di Indonesia</span>
+                <h1>Tingkatkan Pengalaman Digital Anda Bersama <span class="gradient-text">IlyaAllShope</span></h1>
+                <p>Pusat Lisensi Software, Akun Premium, dan Jasa Digital dengan proses kilat & harga paling kompetitif.</p>
+                <div class="hero-btns">
+                    <button class="btn-primary" onclick="showPage('product')">Lihat Katalog <i class="fa-solid fa-arrow-right"></i></button>
+                    <button class="btn-outline" onclick="showPage('contact')">Hubungi Admin</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="product" class="page">
+        <div class="container">
+            <div class="section-title">
+                <h2>Produk Pilihan Kami</h2>
+                <div class="underline"></div>
+            </div>
+            <div id="product-list" class="product-grid">
+                </div>
+        </div>
+    </section>
+
+    <section id="about" class="page">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-card">
+                    <i class="fa-solid fa-shield-halved"></i>
+                    <h3>Legal & Aman</h3>
+                    <p>Semua produk yang kami jual 100% legal dan memiliki garansi penuh.</p>
+                </div>
+                <div class="about-card">
+                    <i class="fa-solid fa-bolt"></i>
+                    <h3>Proses Kilat</h3>
+                    <p>Setelah pembayaran dikonfirmasi, produk dikirim dalam hitungan menit.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="page">
+        <div class="container text-center">
+            <div class="contact-box">
+                <h2>Butuh Bantuan?</h2>
+                <p>Klik tombol di bawah ini untuk terhubung langsung dengan admin kami.</p>
+                <a href="https://wa.me/6285714809634" target="_blank" class="btn-whatsapp">
+                    <i class="fa-brands fa-whatsapp"></i> Chat Admin (0857-1480-9634)
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="login" class="page">
+        <div class="container">
+            <div class="auth-card">
+                <h2>Login Member</h2>
+                <form onsubmit="handleLogin(event)">
+                    <div class="input-group">
+                        <i class="fa-regular fa-envelope"></i>
+                        <input type="email" id="email-input" placeholder="Alamat Email" required>
+                    </div>
+                    <div class="input-group">
+                        <i class="fa-solid fa-lock"></i>
+                        <input type="password" placeholder="Password" required>
+                    </div>
+                    <button type="submit" class="btn-primary full-width">Masuk Ke Akun</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2024 IlyaAllShope | Created for Digital Enthusiasts</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
